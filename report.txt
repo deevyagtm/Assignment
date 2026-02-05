@@ -1,0 +1,7 @@
+File Analysis Report
+===================
+Number of lines: 3
+Number of words: 14
+Number of paragraphs: 1
+Longest line: Welcome to file handling in Python.
+Most frequent word: 'file' occurred 2 times
